@@ -1,0 +1,70 @@
+{
+  "best_model": "Logistic Regression",
+  "comparison": {
+    "Logistic Regression": {
+      "accuracy": 0.75,
+      "precision": 0.7674,
+      "recall": 0.7768,
+      "f1_score": 0.772,
+      "confusion_matrix": [
+        [
+          196,
+          77
+        ],
+        [
+          73,
+          254
+        ]
+      ]
+    },
+    "Decision Tree": {
+      "accuracy": 0.6983,
+      "precision": 0.711,
+      "recall": 0.7523,
+      "f1_score": 0.7311,
+      "confusion_matrix": [
+        [
+          173,
+          100
+        ],
+        [
+          81,
+          246
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.7367,
+      "precision": 0.77,
+      "recall": 0.737,
+      "f1_score": 0.7531,
+      "confusion_matrix": [
+        [
+          201,
+          72
+        ],
+        [
+          86,
+          241
+        ]
+      ]
+    }
+  },
+  "feature_importance": {
+    "State": 0.033755644703456454,
+    "District": 0.11224053279745201,
+    "Locality": 0.0016542330955854276,
+    "Nearby_River": 0.06305867403245921,
+    "Latitude": 0.11341538221483637,
+    "Longitude": 0.10474819824343214,
+    "Distance_from_River_km": 0.7213308989665477,
+    "Rainfall_mm": 0.10606009921257559,
+    "River_Water_Level_m": 0.8173444009551256,
+    "Temperature_C": 0.014867199482435678,
+    "Humidity_percent": 0.01689438767464435,
+    "Elevation_m": 0.292118750713548,
+    "Previous_Flood_Occurrence": 0.5016582158376621
+  },
+  "test_set_size": 600,
+  "train_set_size": 2400
+}
